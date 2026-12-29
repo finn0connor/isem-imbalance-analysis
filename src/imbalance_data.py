@@ -21,7 +21,7 @@ import numpy as np
 import pandas as pd
 from IPython.display import display
 
-from config.paths import PROCESSED_DIR, RAW_5MIN_DIR
+from src.paths import PROCESSED_DIR, RAW_5MIN_DIR
 
 FIVE_MIN_DIR = RAW_5MIN_DIR
 RANKED_SET_DIR = FIVE_MIN_DIR / "ranked_sets"

@@ -47,7 +47,7 @@ if defined THESIS_DATA (
     echo   THESIS_DATA is already set to: %THESIS_DATA%
 ) else (
     echo   The data is not part of the repo. Enter the full path to your
-    echo   thesis-data folder, or press Enter to use the default in config\paths.py.
+    echo   thesis-data folder, or press Enter to use the default in src\paths.py.
     set /p "DATA_PATH=  Path: "
 )
 if defined DATA_PATH (
