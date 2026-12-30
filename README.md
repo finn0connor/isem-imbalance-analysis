@@ -52,7 +52,7 @@ Main findings:
 
 This analysis was the first stage of my master's thesis at Trinity College Dublin, which set out to forecast the imbalance price and find the drivers of its spikes using sensitivity analysis.
 
-Looking further into the pricing mechanism changed that plan. The imbalance price depends on which actions the control room takes in real time. Those decisions involve operator judgement: two operators facing the same system conditions, such as falling inertia, may act at different points. That judgement is not recorded in market data, so a model cannot learn it and a sensitivity analysis cannot attribute price changes to it.
+Looking further into the pricing mechanism changed that plan. The imbalance price depends on which actions the control room takes in real time. Those decisions involve operator judgement: two operators facing the same system conditions, such as falling inertia, may act at different points. That judgement is not recorded in market data, so a model cannot learn it and a sensitivity analysis cannot attribute price changes to it. On top of this, a lot of the balancing and constraint data is not actually made available to the public or even traders, which would make it even harder to attribute certain outputs to particular inputs.
 
 With my supervisor's approval, and after discussing it with colleagues in the industry, I moved the thesis to day-ahead and intraday auction prices. These are driven more directly by fundamentals such as wind, demand and gas prices, which suits both machine learning and sensitivity analysis better.
 
