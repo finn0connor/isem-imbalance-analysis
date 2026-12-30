@@ -1,4 +1,4 @@
-# I-SEM Imbalance Analysis (Original Master's Thesis Research Project Idea)
+# I-SEM Imbalance Analysis (Original Master's Research Project Idea)
 
 An analysis of the electricity imbalance price in Ireland's Integrated Single Electricity Market (I-SEM). It covers two questions: how the price is set, and when it spikes. It began as part of my master's thesis, which has since [moved to day-ahead and intraday prices](#why-this-work-stopped-here). The data is half-hourly, from February 2022 to September 2026.
 
