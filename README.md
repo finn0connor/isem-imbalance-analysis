@@ -2,6 +2,8 @@
 
 An analysis of the electricity imbalance price in Ireland's Integrated Single Electricity Market (I-SEM). It covers two questions: how the price is set, and when it spikes. It began as part of my master's thesis, which has since [moved to day-ahead and intraday prices](#why-this-work-stopped-here). The data is half-hourly, from February 2022 to September 2026.
 
+The background, original objectives and literature review are in the [thesis interim report (PDF, November 2026)](foc_mai_thesis_imbalance_interim_report.pdf).
+
 ![Imbalance and day-ahead prices with spikes marked](figures/spike_week.png)
 
 *Imbalance and day-ahead prices for the week of 5 January 2026, with spike periods marked.*
